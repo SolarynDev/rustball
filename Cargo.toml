@@ -1,0 +1,13 @@
+[package]
+name = "rustball"
+version = "0.1.0"
+edition = "2021"
+description = "A DX-Ball style brick breaker with 50 levels and powerups, built in Rust for Linux"
+license = "MIT"
+repository = "https://github.com/kwalker430/rustball"
+
+[dependencies]
+macroquad = { version = "0.4", default-features = false }
+
+[profile.dev]
+opt-level = 2
