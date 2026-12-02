@@ -29,7 +29,7 @@ and everything below assumes a Linux desktop. Other platforms are not a goal rig
 ### Option 1: prebuilt binary (x86_64 Linux)
 
 1. Download `rustball-linux-x86_64.tar.gz` from the
-   [latest release](https://github.com/kwalker430/rustball/releases/latest).
+   [latest release](https://github.com/SolarynDev/rustball/releases/latest).
 2. Extract and run it:
 
    ```bash
@@ -50,7 +50,7 @@ You need a recent stable Rust toolchain and a C linker (`gcc`).
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 # Fedora: sudo dnf install gcc      Debian/Ubuntu: sudo apt install build-essential
-git clone https://github.com/kwalker430/rustball.git
+git clone https://github.com/SolarynDev/rustball.git
 cd rustball
 cargo run --release
 ```
